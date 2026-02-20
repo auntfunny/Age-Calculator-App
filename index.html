@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body class="flex justify-center items-center bg-accGray1 min-h-screen font-poppins">
+    <main class="relative flex flex-col justify-center items-center w-xs md:w-xl lg:w-3xl px-6 lg:px-10 py-10 rounded-3xl rounded-br-[96px] bg-accWhite">
+      <section id="inputsSection" class="flex justify-evenly lg:justify-start gap-3 lg:gap-22 w-full">
+        <div class="realative w-22 lg:w-36">
+          <label id="dayInputLabel" for="dayInput" class="text-accGray3 text-xs font-bold ">D A Y</label>
+          <input type="number" inputmode="numeric" id="dayInput" name="dayInput" placeholder="DD" class="inset-ring-1 inset-ring-accGray2 rounded-md p-3 lg:px-5 text-xl lg:text-[32px] font-extrabold text-accBlack w-22 lg:w-36 hover:inset-ring-1 hover:inset-ring-accPurple focus:outline-none focus:inset-ring-1 focus:inset-ring-accPurple caret-accPurple transition duration-150 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none">
+          <p id="dayRequiredError" class="absolute hidden text-accRed text-xs italic">This field is required</p>
+          <p id="dayValidError" class="absolute hidden text-accRed text-xs italic">Must be a valid day</p>
+          <p id="totalValidError" class="absolute hidden text-accRed text-xs italic">Must be a valid date</p>
+        </div>
+        <div class="relative w-22 lg:w-36">
+          <label id="monthInputLabel" for="monthInput" class="text-accGray3 text-xs font-bold">M O N T H</label>
+          <input type="number" inputmode="numeric" id="monthInput" name="monthInput" placeholder="MM" class="inset-ring-1 inset-ring-accGray2 rounded-md p-3 lg:px-5 text-xl lg:text-[32px] font-extrabold text-accBlack w-22 lg:w-36 hover:inset-ring-1 hover:inset-ring-accPurple focus:outline-none focus:inset-ring-1 focus:inset-ring-accPurple caret-accPurple transition duration-150 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none">
+          <p id="monthRequiredError" class="absolute hidden text-accRed text-xs italic">This field is required</p>
+          <p id="monthValidError" class="absolute hidden text-accRed text-xs italic">Must be a valid month</p>
+        </div>
+        <div class="relative w-22 lg:w-36">
+          <label id="yearInputLabel" for="yearInput" class="text-accGray3 text-xs font-bold">Y E A R</label>
+          <input type="number" inputmode="numeric" id="yearInput" name="yearInput" placeholder="YYYY" class="inset-ring-1 inset-ring-accGray2 rounded-md p-3 lg:px-5 text-xl lg:text-[32px] font-extrabold text-accBlack w-22 lg:w-36 hover:inset-ring-1 hover:inset-ring-accPurple focus:outline-none focus:inset-ring-1 focus:inset-ring-accPurple caret-accPurple transition duration-150 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none">
+          <p id="yearRequiredError" class="absolute hidden text-accRed text-xs italic">This field is required</p>
+          <p id="yearValidError" class="absolute hidden text-accRed text-xs italic">Must be in the past</p>
+        </div>
+      </section>
+      <hr class="border-accGray2 border w-[95%] my-16">
+      <button type="button" id="calculateButton" class="absolute flex top-38 lg:top-40 lg:right-10 justify-center align-center w-16 lg:w-20 h-16 lg:h-20 rounded-full mx-auto lg:mx-0 bg-accPurple hover:bg-accBlack hover:cursor-pointer active:scale-105 transition-colors duration-200"><img src="./src/images/icon-arrow.svg" alt="Arrow Icon" class="w-7 lg:w-12"></button>
+      <section id="outputsSection" class="flex flex-col justify-center w-full items-start">
+        <div class="flex text-5xl md:text-6xl lg:text-8xl font-extrabold italic">
+          <output id="yearOutput" class="text-accPurple">- -</output>
+          <p class="text-accBlack pl-1">years</p>
+        </div>
+        <div class="flex text-5xl md:text-6xl lg:text-8xl font-extrabold italic">
+          <output id="monthOutput" class="text-accPurple">- -</output>
+          <p class="text-accBlack pl-1">months</p>
+        </div>
+        <div class="flex text-5xl md:text-6xl lg:text-8xl font-extrabold italic">
+          <output id="dayOutput" class="text-accPurple">- -</output>
+          <p class="text-accBlack pl-1">days</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
